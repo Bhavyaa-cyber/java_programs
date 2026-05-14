@@ -1,0 +1,1 @@
+Developed basic Java applications demonstrating concepts like loops, conditional statements, functions, and object-oriented programming. Uploaded sample programs including calculator, factorial, and student grading system.
